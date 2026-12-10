@@ -1,0 +1,48 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local credentials/configuration
+.env
+.env.*
+# Local model inputs/results and generated exports (not public by default)
+upload/
+work/
+output/
+exports/
+models/
+*.mmZLib
+*.mmzlib
+*.nam
+*.dis
+*.bas
+*.lpf
+*.wel
+*.lak
+*.lakg1
+*.bhd
+*.hds
+*.hed
+*.lst
+*.log
+*.png
+*.pdf
+*.svg
+*.xlsx
+*.csv
+*.zip
+# Local binary builds
+build/
+dist/
+*.spec
+EXE_KESZITES.bat

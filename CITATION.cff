@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Ha munkád során használod a FloView alkalmazást, hivatkozz erre a szoftverre."
+title: "FloView"
+version: "A0.06"
+date-released: "2026-12-10"
+type: software
+authors:
+  - family-names: "Feigl"
+    given-names: "András"
+license: MIT
+abstract: "Python-alapú grafikus utófeldolgozó MODFLOW-2005 strukturált rácsú modellek eredményeihez."
